@@ -3,7 +3,6 @@ from fastapi import FastAPI
 
 from .settings import settings
 from .routers import router
-
 from .db.initdb import initdb
 
 app = FastAPI(debug=False)
